@@ -121,7 +121,7 @@ if($is_submit){ // if submitted:
 		$output .= "<script>window.SUP_RcidArray = ".json_encode($rcids).";</script>";
 		if($oldest_patrolled == 0 || $last_unpatrolled == 0 || $most_recent == true){
 			echo '<p class="error">There are no unpatrolled edits to the choosen page.</p><!--';
-			var_dump($GLOBALS);
+			
 			echo "-->";
 		} else {
 			echo $output;
